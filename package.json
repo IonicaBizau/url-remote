@@ -1,6 +1,6 @@
 {
   "name": "url-remote",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Checks if a given url is a remote url or not.",
   "main": "lib/index.js",
   "directories": {
